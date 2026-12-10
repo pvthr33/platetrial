@@ -4,6 +4,18 @@ PlateTrial reuses the data, codes and software below under the licences shown. T
 
 == DATA AND CODES ==
 
+DISEASE SCORE: IBD-CONTROL
+IBD-Control © Keith Bodger, 2014. The authors place no charges or restrictions on its use.
+Inflammatory Bowel Disease Control Questionnaire. Bodger K, Ormerod C, Shackcloth D, Harrison M. Gut 2014;63:1092-1102.
+
+DISEASE SCORE: PSAID-12
+PsAID-12 was developed by EULAR and is available free of charge.
+Psoriatic Arthritis Impact of Disease. Gossec L, de Wit M, Kiltz U, et al. Ann Rheum Dis 2014;73:1012-1019 (EULAR PsAID12 for clinical practice). Change that matters: Gossec L, et al. RMD Open 2024;10:e003548.
+
+DISEASE SCORE: PDDS
+The PDDS is provided for use by the NARCOMS Registry: www.narcoms.org/pdds. NARCOMS is supported in part by the Consortium of Multiple Sclerosis Centers (CMSC) and the CMSC Foundation.
+Patient-Determined Disease Steps. Hohol MJ, Orav EJ, Weiner HL. Neurology 1995;45:251-255, and Mult Scler 1999;5:349-354. Marrie RA, Goldman M. Mult Scler 2007;13:1176-1182. Learmonth YC, et al. BMC Neurology 2013;13:37.
+
 FOOD DATA: USDA FOODDATA CENTRAL
 U.S. Department of Agriculture, Agricultural Research Service, Beltsville Human Nutrition Research Center. FoodData Central: Survey Foods (FNDDS 2021-2023). 2024. fdc.nal.usda.gov. Public domain (CC0 1.0); FoodData Central asks users to name it as the source.
 https://fdc.nal.usda.gov
