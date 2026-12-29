@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <title>PlateTrial</title>
-  <rect width="512" height="512" rx="112" fill="#0f5c4d"/>
-  <circle cx="256" cy="256" r="176" fill="#f7f6f2"/>
-  <path d="M256 124a132 132 0 0 0 0 264z" fill="#f2dfa6"/>
-  <path d="M256 124a132 132 0 0 1 0 264z" fill="#bcd6ea"/>
-  <circle cx="256" cy="256" r="132" fill="none" stroke="#0f5c4d" stroke-width="10"/>
-  <path d="M256 104v304" stroke="#0f5c4d" stroke-width="16" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#4a2842"/><g transform="translate(56 56) scale(8.3333)" fill="none" stroke="#fdf8f4" stroke-linecap="round"><path d="M16.21 38.66A16.6 16.6 0 0 1 26.31 7.56" stroke-width="6.4"/><path d="M32.30 9.62A16.6 16.6 0 0 1 22.26 40.51" stroke-width="1.9"/></g></svg>
